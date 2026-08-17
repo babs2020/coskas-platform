@@ -23,8 +23,8 @@ export default async function Navbar() {
     <header className="sticky top-0 z-40 border-b" style={{ background: "var(--coskas-green-900)", borderColor: "var(--coskas-green-700)" }}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
-          <Link href="/" className="shrink-0 rounded bg-white/95 px-2 py-1">
-            <Logo size={32} />
+          <Link href="/" className="shrink-0 flex items-center">
+            <Logo size={44} textColor="white" />
           </Link>
 
           <nav className="hidden md:flex items-center gap-1">

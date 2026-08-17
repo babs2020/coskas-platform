@@ -4,15 +4,16 @@
   --background: #f7f7f2;
   --foreground: #1a1a1a;
 
-  /* Charte graphique COSKAS (cf. cahier des charges §7.2) */
-  --coskas-green-950: #06210f;
-  --coskas-green-900: #0a2e17;
-  --coskas-green-800: #0f3d1f;
-  --coskas-green-700: #155029;
-  --coskas-green-600: #1c6635;
-  --coskas-green-500: #237d41;
-  --coskas-green-100: #e3f0e6;
-  --coskas-green-50: #f2f8f3;
+  /* Charte graphique COSKAS (cf. cahier des charges §7.2)
+     Vert mesuré directement sur le logo officiel (coskas.net) : #078e38 */
+  --coskas-green-950: #011c0b;
+  --coskas-green-900: #022d12;
+  --coskas-green-800: #03441b;
+  --coskas-green-700: #056327;
+  --coskas-green-600: #068032;
+  --coskas-green-500: #078e38;
+  --coskas-green-100: #e1f1e7;
+  --coskas-green-50: #f3f9f5;
 
   --coskas-gold-600: #b8860b;
   --coskas-gold-500: #d4a017;
