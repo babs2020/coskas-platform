@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f7f2;
+  --foreground: #1a1a1a;
+
+  /* Charte graphique COSKAS (cf. cahier des charges §7.2) */
+  --coskas-green-950: #06210f;
+  --coskas-green-900: #0a2e17;
+  --coskas-green-800: #0f3d1f;
+  --coskas-green-700: #155029;
+  --coskas-green-600: #1c6635;
+  --coskas-green-500: #237d41;
+  --coskas-green-100: #e3f0e6;
+  --coskas-green-50: #f2f8f3;
+
+  --coskas-gold-600: #b8860b;
+  --coskas-gold-500: #d4a017;
+  --coskas-gold-400: #e6b82f;
+  --coskas-gold-100: #fbf1d6;
+
+  --coskas-red-600: #a11d1d;
+  --coskas-red-500: #c22a2a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Segoe UI", ui-sans-serif, system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-coskas-green-950: var(--coskas-green-950);
+  --color-coskas-green-900: var(--coskas-green-900);
+  --color-coskas-green-800: var(--coskas-green-800);
+  --color-coskas-green-700: var(--coskas-green-700);
+  --color-coskas-green-600: var(--coskas-green-600);
+  --color-coskas-green-500: var(--coskas-green-500);
+  --color-coskas-green-100: var(--coskas-green-100);
+  --color-coskas-green-50: var(--coskas-green-50);
+
+  --color-coskas-gold-600: var(--coskas-gold-600);
+  --color-coskas-gold-500: var(--coskas-gold-500);
+  --color-coskas-gold-400: var(--coskas-gold-400);
+  --color-coskas-gold-100: var(--coskas-gold-100);
+
+  --color-coskas-red-600: var(--coskas-red-600);
+  --color-coskas-red-500: var(--coskas-red-500);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.pattern-islamic {
+  background-image: radial-gradient(circle at 1px 1px, rgba(212, 160, 23, 0.15) 1px, transparent 0);
+  background-size: 20px 20px;
+}
